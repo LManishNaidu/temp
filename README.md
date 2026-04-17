@@ -109,3 +109,8 @@ This will start the development server on `http://localhost:3000` by default.
 
 
 You can deploy the application to a hosting platform of your choice. Refer to the platform's documentation for specific deployment instructions.
+
+
+
+END
+
